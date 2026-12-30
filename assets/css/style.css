@@ -156,3 +156,48 @@ h2 { margin: 17px 0 0; font-size: clamp(32px, 4vw, 47px); line-height: 1.55; }
   .contact-panel { padding: 18px; }
   .hero-bottom { align-items: flex-start; gap: 15px; flex-direction: column; }
 }
+
+
+/* Readability refinement: stronger typography and clearer text hierarchy */
+.brand-copy strong { font-size: 16px; font-weight: 800; }
+.brand-copy small { font-size: 12px; font-weight: 600; }
+.primary-nav { font-size: 14px; font-weight: 600; color: #354b4e; }
+.eyebrow, .section-kicker { font-size: 13px; font-weight: 800; }
+h1, h2 { font-weight: 750; }
+h1 em, h2 em { font-weight: 600; }
+.hero-lead { color: #46595c; font-size: 16px; font-weight: 500; }
+.hero-note { color: #59696a; font-size: 13px; font-weight: 500; }
+.button, .text-link { font-size: 14px; font-weight: 700; }
+.portrait-caption { font-size: 13px; font-weight: 700; }
+.caption-city { font-size: 12px; font-weight: 600; }
+.hero-bottom { color: #687675; font-size: 12px; font-weight: 600; }
+.intro-body p { color: #405457; font-size: 16px; font-weight: 500; }
+.intro-body .muted { color: #657271; font-size: 13px; font-weight: 500; }
+.section-heading > p { color: #58696b; font-size: 14px; font-weight: 500; }
+.service-placeholder h3 { font-size: 18px; font-weight: 700; }
+.service-placeholder p { color: #58696b; font-size: 14px; font-weight: 500; }
+.service-number { font-size: 22px; font-weight: 700; }
+.city-index { font-size: 11px; font-weight: 700; }
+.city-icon { font-size: 15px; font-weight: 700; }
+.city-card h3 { font-size: 25px; font-weight: 700; }
+.city-card p { color: #58696b; font-size: 14px; font-weight: 500; }
+.city-card-dark p { color: #e0e6e3; }
+.contact-lead { color: #e0e7e4; font-size: 15px; font-weight: 500; }
+.contact-row small { font-size: 12px; font-weight: 700; }
+.contact-row strong { color: #fffefa; font-size: 15px; font-weight: 700; }
+.privacy-note { color: #c5d0cc; font-size: 12px; font-weight: 500; }
+.footer-inner p { color: #c0cbc7; font-size: 12px; font-weight: 500; }
+.copyright { font-size: 12px; font-weight: 700; }
+
+@media (max-width: 800px) {
+  .primary-nav { font-size: 15px; }
+}
+@media (max-width: 520px) {
+  h1 { font-size: 44px; font-weight: 800; }
+  h2 { font-size: 36px; font-weight: 750; }
+  .hero-lead { font-size: 15px; }
+  .intro-body p { font-size: 15px; }
+  .service-placeholder h3 { font-size: 17px; }
+  .service-placeholder p { font-size: 13px; }
+  .contact-row strong { font-size: 14px; }
+}
